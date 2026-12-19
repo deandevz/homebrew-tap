@@ -1,6 +1,6 @@
 cask "king-bot" do
-  version "0.2.25"
-  sha256 "874b681b3a4af1a4b82e6db807d720957b9dc8ab7bcd65decaa86fd019039697"
+  version "0.2.26"
+  sha256 "b1ac2e3f2a1515b153a48b5d75fdcfabb08fe6f66bac20faef5b7ac5eb34af0a"
 
   url "https://bot.kingdeanprod.com/downloads/mac/King-Bot-#{version}-arm64-mac.zip"
   name "King Bot"
